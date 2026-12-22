@@ -4,58 +4,90 @@ description: Lock blocks to your group with reinforcements, and what it takes to
 
 # Reinforcement
 
-Reinforcing a block locks it to a [group](./groups):
+Anyone can break an ordinary block or open an ordinary chest. Reinforcing a block locks it to a [group](./groups):
 
-- It takes far longer for others to break. All damage goes into the reinforcement first, and it doesn't heal.
-- Only members with the Access permission can use it, if it's a chest, door, bench or anything else you can use.
+- **It's much harder to break.** Damage goes to the reinforcement first, and it doesn't heal unless repaired.
+- **Only your group can use it.** Chests, doors, benches and anything else you can use only work for members of the group (or parent group) with Access permission.
+
+A multiblock door, chest, bench, etc. counts as one, and needs one reinforcement.
+
+## Your first reinforcement
+
+1. Craft a Reinforcement Workbench at a Workbench, from 4 Iron Ingots, 10 logs and 10 stone of any kind.
+2. Use it to craft a few Basic Reinforcements.
+3. Open `/reinforce` and pick your group. If you don't have one yet, create it in `/groups`.
+4. Run `/rr`, then hit a block while holding a Basic Reinforcement.
+5. Run `/rr` again to stop.
 
 ## Materials
 
-Craft these at the [Reinforcement Workbench](./recipes#workbenches). Each reinforces one block.
+Each material reinforces one block.
 
-| | Material | Strength |
-|---|---|--:|
-| ![](/items/reinforcement-basic.png) | Basic Reinforcement | 25 |
-| ![](/items/reinforcement-reinforced.png) | Iron Reinforcement | 150 |
-| ![](/items/reinforcement-fortified.png) | Fortified Reinforcement | 600 |
+| | Material | Strength | Ingredients | Makes |
+|---|---|--:|---|--:|
+| ![](/items/reinforcement-basic.png) | Basic Reinforcement | 25 | 8 stone (any) | 4 |
+| ![](/items/reinforcement-reinforced.png) | Iron Reinforcement | 150 | 1 Iron Ingot, 4 stone (any) | 4 |
+| ![](/items/reinforcement-fortified.png) | Fortified Reinforcement | 600 | 1 Thorium Ingot, 1 Iron Ingot | 2 |
 
-Strength is counted in ordinary blocks: breaking through a strength of 25 takes as much work as mining that block 25
-times. A better tool still helps.
+Strength is counted in normal breaks: getting through a strength of 25 takes as much work as mining that block 25 times.
 
 ## Modes
 
-Open `/reinforce` to pick your group, material and mode, or use the shortcuts. Running a shortcut again turns its mode
-off.
+Pick a mode in `/reinforce`, or use its shortcut. Running a shortcut again turns it off.
 
-### Fortify: `/rf`
+| Mode | Shortcut | What it does |
+|---|---|---|
+| Fortify | `/rf` | Reinforces every block you place |
+| Reinforce | `/rr` | Reinforces blocks you hit while holding a material |
+| Info | `/ri` | Shows the reinforcement of blocks you hit |
 
-Every block you place is reinforced, using up one of your chosen material. If you run out, you can't place blocks until
-you get more or turn the mode off.
+### Fortify
 
-`/rf <group> <material>` picks both as it turns on. Without a material, it uses the one you're holding.
+Each block you place uses up one of your chosen material. If you run out, you can't place blocks until you get more or
+turn the mode off.
 
-### Reinforce: `/rr`
+If you're holding a material when you run `/rf`, it uses that one. You can also name the group, as in
+`/rf Icenia/Vault`, and a material after it.
 
-Hit a block while holding a material to reinforce it. This also works on blocks that are already reinforced to a group
-you can reinforce to: hit one with another material to change it, or with the same one to restore its strength.
+### Reinforce
 
-### Info: `/ri`
+Hitting a block that isn't reinforced locks it to your chosen group. You can name the group here too, e.g. `/rr Icenia/Vault`.
 
-Hit a block to see its group and how much strength is left. Reinforced blocks near you sparkle, in red if they belong to
-a group you can't access.
+If the block is already reinforced to a group you can reinforce to, it stays with that group:
 
-## Taking reinforcements down
+- **Hit it with a different material** to swap it. You get the old material back if it wasn't damaged.
+- **Hit it with the same material** to bring it back to full strength.
 
-Turn on bypass with `/rb` to break your own groups' reinforced blocks like ordinary ones. You need the Bypass
-Reinforcements permission, and you get the material back.
+### Info
+
+Hit a block to see its group, material and remaining strength. Reinforced blocks within 16 blocks of you sparkle, in red
+if they belong to a group you can't access.
+
+## Removing reinforcements
+
+Run `/rb` to turn on bypass. You then break your groups' reinforced blocks like ordinary ones and get the material
+back. Run it again to turn it off.
 
 ::: warning
-Leave some room in your inventory. If the material doesn't fit, it's lost.
+Leave some room in your inventory for now. If the material doesn't fit it's lost.
 :::
+
+## Permissions
+
+Your role in the group decides what you can do. Owners can do everything, and the other roles start with the following:
+
+| Permission | Lets you | Admin | Member |
+|---|---|:-:|:-:|
+| Reinforce | Reinforce blocks to the group | ✓ | ✓ |
+| Access | Use its reinforced chests, doors and benches | ✓ | ✓ |
+| Bypass Reinforcements | Break its reinforced blocks with `/rb` | ✓ | |
 
 ## Raiding
 
-Hitting a reinforced block wears its reinforcement down, and the cracks show how much is left. Once it gives way, the
-block is an ordinary block again.
+Reinforcements buy you time, but they don't make you invincible. Anyone can wear one down by hitting the block, and once
+it gives way, the block is an ordinary block again.
 
-Explosions wear reinforcements down too. While a reinforced block stands, it shields the blocks behind it.
+The cracks show how worn down a reinforcement is. They may fade when you stop hitting it, but the damage is still there. Use
+`/ri` or hit it again to see how much is left.
+
+Explosions wear reinforcements down too. While a reinforced block, it will shield the blocks behind it.

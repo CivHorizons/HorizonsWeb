@@ -78,7 +78,7 @@ export default defineConfig({
           ],
         },
         {
-          text: 'Your Land',
+          text: 'Mechanics',
           items: [
             { text: 'Reinforcement', link: '/wiki/reinforcement' },
             { text: 'Sentries and Sentinels', link: '/wiki/surveillance' },

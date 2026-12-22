@@ -8,7 +8,6 @@ export const disabledPages = [
   'world',
   'groups',
   'chat',
-  'reinforcement',
   'surveillance',
   'aegis',
   'commands',

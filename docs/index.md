@@ -26,19 +26,18 @@ features:
     title: Groups
     details: Found a town, invite people, and decide with roles who may do what. Split it into subgroups as it grows.
     link: /wiki/groups
+  - icon:
+      src: /items/reinforcement-fortified.png
+      alt: Fortified Reinforcement
+    title: Reinforcement
+    details: Lock blocks, doors and chests to your group. Raiders have to break through every one of them.
+    link: /wiki/reinforcement
   - &soon
     icon: <span class="coming-soon">?</span>
     title: Coming soon
     details: Still under wraps.
   - *soon
-  - *soon
   # Not revealed yet. When one is, uncomment it and remove a "coming soon" card.
-  # - icon:
-  #     src: /items/reinforcement-fortified.png
-  #     alt: Fortified Reinforcement
-  #   title: Reinforcement
-  #   details: Lock blocks, doors and chests to your group. Raiders have to break through every one of them.
-  #   link: /wiki/reinforcement
   # - icon:
   #     src: /items/sentinel.png
   #     alt: Sentinel
