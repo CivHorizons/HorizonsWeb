@@ -21,8 +21,8 @@ hero:
 
 features:
   - icon:
-      src: /items/bench-reinforcement.png
-      alt: Reinforcement Workbench
+      src: /items/groups.png
+      alt: A blue banner bearing a green shield
     title: Groups
     details: Found a town, invite people, and decide with roles who may do what. Split it into subgroups as it grows.
     link: /wiki/groups
