@@ -1,0 +1,15 @@
+{
+  "name": "horizons-web",
+  "private": true,
+  "type": "module",
+  "description": "The CivHorizons homepage and wiki",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "@fontsource/noto-serif": "^5.3.1",
+    "vitepress": "^1.6.4"
+  }
+}

@@ -1,0 +1,93 @@
+/* Colours from the CivHorizons logo */
+:root {
+  --ch-night: #101a3a;
+  --ch-dusk: #24356b;
+  --ch-ember: #c0473a;
+  --ch-gold: #ffc857;
+  --ch-gold-deep: #e89b2f;
+  --ch-sun: #fff3c4;
+  --ch-stone: #0b1028;
+
+  --ch-font-heading: 'Noto Serif', Georgia, serif;
+
+  /* Gold is too light to read on white, so the light theme uses a darker one */
+  --vp-c-brand-1: #8f5500;
+  --vp-c-brand-2: #a86708;
+  --vp-c-brand-3: #a35f00;
+  --vp-c-brand-soft: rgba(232, 155, 47, 0.16);
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(180deg, #b87212, #8f5500);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(232, 155, 47, 0.55), transparent 70%);
+  --vp-home-hero-image-filter: blur(48px);
+}
+
+.dark {
+  --vp-c-bg: #0e1530;
+  --vp-c-bg-alt: var(--ch-stone);
+  --vp-c-bg-elv: #16204a;
+  --vp-c-bg-soft: #16204a;
+  --vp-c-divider: #2a3766;
+  --vp-c-gutter: #080c1f;
+  --vp-c-border: #3b4f8a;
+
+  --vp-c-brand-1: var(--ch-gold);
+  --vp-c-brand-2: var(--ch-gold-deep);
+  --vp-c-brand-3: var(--ch-gold);
+  --vp-c-brand-soft: rgba(255, 200, 87, 0.14);
+
+  --vp-button-brand-text: var(--ch-stone);
+  --vp-button-brand-hover-text: var(--ch-stone);
+  --vp-button-brand-active-text: var(--ch-stone);
+
+  --vp-home-hero-name-background: linear-gradient(180deg, var(--ch-sun), var(--ch-gold-deep));
+}
+
+.VPHero .name,
+.VPHero .text,
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3,
+.VPNavBarTitle .title {
+  font-family: var(--ch-font-heading);
+}
+
+.VPHero .name {
+  font-weight: 900;
+}
+
+/* The home page's sky, down to the ember line that closes the banner */
+.dark .VPHome > .VPHero {
+  background: linear-gradient(180deg, var(--ch-night), var(--ch-dusk));
+  border-bottom: 4px solid var(--ch-ember);
+  margin-bottom: 48px;
+}
+
+/* Item icons in tables */
+.vp-doc td img {
+  width: 40px;
+  min-width: 40px;
+  height: 40px;
+}
+
+/* Home page cards for features that aren't revealed yet */
+.VPFeature:has(.coming-soon) {
+  border: 1px dashed var(--vp-c-border);
+  background: transparent;
+}
+
+.VPFeature:has(.coming-soon) .title {
+  color: var(--vp-c-text-2);
+}
+
+.coming-soon {
+  color: var(--vp-c-brand-1);
+  font-family: var(--ch-font-heading);
+  font-weight: 900;
+}
+
+/* The text below the home page's features */
+.home-content {
+  max-width: 1152px;
+  margin: 48px auto 0;
+}
