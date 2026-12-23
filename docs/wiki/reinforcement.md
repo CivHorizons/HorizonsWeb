@@ -87,7 +87,7 @@ Your role in the group decides what you can do. Owners can do everything, and th
 Reinforcements buy you time, but they don't make you invincible. Anyone can wear one down by hitting the block, and once
 it gives way, the block is an ordinary block again.
 
-The cracks show how worn down a reinforcement is. They may fade when you stop hitting it, but the damage is still there. Use
-`/ri` or hit it again to see how much is left.
+The cracks show how worn down a reinforcement is, and they stay until it's repaired or broken. Use `/ri` to see exactly how
+much is left.
 
 Explosions wear reinforcements down too. While a reinforced block, it will shield the blocks behind it.
