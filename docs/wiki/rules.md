@@ -50,8 +50,27 @@ to change it, or change it ourselves if it can't wait.
 
 ## If you break a rule
 
-What happens depends on how serious it was and whether it's happened before: a warning, a temporary ban or a permanent
-ban. We may also remove items or builds that came from breaking a rule.
+In order to enforce rules consistently, we have a set of penalty guidelines to be used by admins and moderators
+and administrators. Note that while these guidelines exist, the sanction may be modified by the admin team as needed.
+
+For cases not covered by this list, admin discretion is used.
+Any penalty may be judged in combination with any past warnings or offenses.
+Players may be banned from the game, discord, or both.
+
+| Offense | Penalties | Discord? |
+| --- | --- | --- |
+| Inappropriate content| Warning, 7 days, 30 days, permanent | Depends |
+| Causing lag on purpose | Warning, 7 days, 30 days, permanent |
+| Harassment or sexual comments | Warning, 7 days, 30 days, permanent | Yes |
+| Playing on more than one account | Warning, 7 days, 30 days, permanent |
+| Account Sharing | 7 days, 30 days, permanent |
+| Exploiting bugs | 7 days, 30 days, permanent |
+| Hate speech | 30 days, permanent | Yes |
+| Cheating | 30 days, permanent |
+| Threats against real people, or sharing private information | Permanent | Yes |
+| Evading a ban | Permanent | Yes |
+| Attacking the server| Permanent | Yes |
+
 
 Staff follow the same rules, and don't use their powers to help themselves or their friends in the game.
 
