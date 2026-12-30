@@ -39,6 +39,15 @@ Place a [Sentry](./surveillance) and reinforce it. Your group gets a message whe
 When your town is worth taking, put up an [Aegis](./aegis) to stop other groups from building or reinforcing on your
 land.
 
+## Link your Discord account
+
+Linking tells the bot in [our Discord](https://discord.gg/XeuxQmvQEE) which player you are.
+
+1. Run `/link` in game to get a code
+2. Enter `/link <code>` in our Discord
+
+Don't share your code.
+
 ## Bugs and feedback
 
 Report bugs through the report option in [our Discord](https://discord.gg/XeuxQmvQEE). Ideas, complaints and suggestions go there too, and we read all

@@ -34,3 +34,14 @@ Each opens the Horizons menu on its own tab.
 | `/c <group> <message>` | Sends one message to a group |
 | `/c <group>` | Switches your chat to a group |
 | `/c` | Goes back to local chat |
+
+## Discord
+
+[Linking your Discord account](./getting-started#link-your-discord-account) takes one command in game and one in
+[our Discord](https://discord.gg/XeuxQmvQEE).
+
+| Command | Where | What it does |
+|---|---|---|
+| `/link` | In game | Gives you a code to link your Discord account with |
+| `/link <code>` | Discord | Links your Discord account to the player the code was given to |
+| `/account` | Discord | Shows which player you're linked to |
