@@ -7,7 +7,7 @@ lastUpdated: false
 
 # Privacy
 
-Updated December 22, 2026
+Updated December 29, 2026
 
 I'm SoundTech, and I run CivHorizons as a hobby. If you have a question about any of this, create a ticket in [our
 Discord](https://discord.gg/XeuxQmvQEE).
@@ -23,6 +23,8 @@ The server stores your Hytale username and account ID, and what it needs to run 
 groups and what you do in the world. It also keeps logs, which include your IP address, chat (group chat too) and
 commands.
 
+If you use our discord bot, we also store your discord account ID and associate it with your Hytale account.
+
 This is used to run the game, fix bugs, and deal with cheating and abuse. There's no fixed limit yet on how long it's
 kept. I never see your Hytale password or email.
 
@@ -34,7 +36,7 @@ kept. I never see your Hytale password or email.
 - **GitHub** hosts this website, so it sees your IP address when a page loads.
 - **Hypixel Studios** makes Hytale and checks your account when you join. The server also sends them statistics, such as
   how many players are online, without names.
-- **Discord** handles anything you post in our Discord.
+- **Discord** handles anything you post in our Discord
 
 I don't sell or share your data with anyone else, unless the law requires it.
 
