@@ -57,7 +57,7 @@ Staff follow the same rules, and don't use their powers to help themselves or th
 
 ## Reports and appeals
 
-Report rule breaking on [Discord](https://discord.gg/XeuxQmvQEE), with screenshots or video if you have them. If you think a ban was wrong, appeal it
-there too.
+Report rule breaking on [Discord](https://discord.gg/XeuxQmvQEE), with screenshots or video if you have them.
+If you think a ban was wrong it can be [appealed](/appeal).
 
 These rules may change during the alpha. The [Terms of Service](/terms) apply as well.
