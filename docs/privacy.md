@@ -7,7 +7,7 @@ lastUpdated: false
 
 # Privacy
 
-Updated December 29, 2026
+Updated December 30, 2026
 
 I'm SoundTech, and I run CivHorizons as a hobby. If you have a question about any of this, create a ticket in [our
 Discord](https://discord.gg/XeuxQmvQEE).
@@ -32,7 +32,7 @@ kept. I never see your Hytale password or email.
 
 - **Other players** see your username and what you do in the game. Some of what you do may also be recorded for other
   players to read later.
-- **Amazon AWS** hosts the server and its backups.
+- **OVHcloud** hosts the server and it's backups.
 - **GitHub** hosts this website, so it sees your IP address when a page loads.
 - **Hypixel Studios** makes Hytale and checks your account when you join. The server also sends them statistics, such as
   how many players are online, without names.
