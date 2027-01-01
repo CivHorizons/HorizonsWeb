@@ -36,7 +36,7 @@ Use the Aegis to see its strength and repair it. You need the Manage Aegis permi
 | Type | Repaired with | Strength restored by each |
 |---|---|--:|
 | Frontier | Basic Reinforcement | 5 |
-| Citadel | Iron Reinforcement | 10 |
+| Citadel | Ironclad Reinforcement | 10 |
 | Vault | Fortified Reinforcement | 25 |
 
 A growing Aegis can only be repaired up to what it has grown to so far.

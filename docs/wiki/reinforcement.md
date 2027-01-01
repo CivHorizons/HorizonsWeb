@@ -25,11 +25,11 @@ Each material reinforces one block.
 
 | | Material | Strength | Ingredients | Makes |
 |---|---|--:|---|--:|
-| ![](/items/reinforcement-basic.png) | Basic Reinforcement | 25 | 8 stone (any) | 4 |
-| ![](/items/reinforcement-reinforced.png) | Iron Reinforcement | 150 | 1 Iron Ingot, 4 stone (any) | 4 |
-| ![](/items/reinforcement-fortified.png) | Fortified Reinforcement | 600 | 1 Thorium Ingot, 1 Iron Ingot | 2 |
+| ![](/items/reinforcement-basic.png) | Basic Reinforcement | 50 | 8 stone (any) | 4 |
+| ![](/items/reinforcement-ironclad.png) | Ironclad Reinforcement | 600 | 1 Iron Ingot, 4 stone (any) | 4 |
+| ![](/items/reinforcement-fortified.png) | Fortified Reinforcement | 3,000 | 1 Thorium Ingot, 1 Iron Ingot | 2 |
 
-Strength is counted in normal breaks: getting through a strength of 25 takes as much work as mining that block 25 times.
+Strength is counted in normal breaks: getting through a strength of 50 takes as much work as mining that block 50 times.
 
 ## Modes
 
@@ -55,8 +55,11 @@ Hitting a block that isn't reinforced locks it to your chosen group. You can nam
 
 If the block is already reinforced to a group you can reinforce to, it stays with that group:
 
-- **Hit it with a different material** to swap it. You get the old material back if it wasn't damaged.
+- **Hit it with a different material** to swap it. You get the old material back if it's lost no more than 25% of its strength.
 - **Hit it with the same material** to bring it back to full strength.
+
+You have to wait 30 seconds after the last hit on a reinforced block before you can do either, or reinforce a new block in
+its place.
 
 ### Info
 
@@ -66,7 +69,7 @@ if they belong to a group you can't access.
 ## Removing reinforcements
 
 Run `/rb` to turn on bypass. You then break your groups' reinforced blocks like ordinary ones and get the material
-back. Run it again to turn it off.
+back, unless they've lost more than 25% of their strength. Run it again to turn it off.
 
 ::: warning
 Leave some room in your inventory for now. If the material doesn't fit it's lost.
@@ -86,6 +89,8 @@ Your role in the group decides what you can do. Owners can do everything, and th
 
 Reinforcements buy you time, but they don't make you invincible. Anyone can wear one down by hitting the block, and once
 it gives way, the block is an ordinary block again.
+
+A block can't be repaired within 30 seconds of its last hit, so keep hitting it and its owners can't undo your work.
 
 The cracks show how worn down a reinforcement is, and they stay until it's repaired or broken. Use `/ri` to see exactly how
 much is left.

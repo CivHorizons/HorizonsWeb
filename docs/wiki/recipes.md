@@ -21,7 +21,7 @@ Crafted at the Reinforcement Workbench. See [Reinforcement](./reinforcement).
 | | Item | Makes | Ingredients |
 |---|---|--:|---|
 | ![](/items/reinforcement-basic.png) | Basic Reinforcement | 4 | 8 stone (any) |
-| ![](/items/reinforcement-reinforced.png) | Iron Reinforcement | 4 | 1 Iron Ingot, 4 stone (any) |
+| ![](/items/reinforcement-ironclad.png) | Ironclad Reinforcement | 4 | 1 Iron Ingot, 4 stone (any) |
 | ![](/items/reinforcement-fortified.png) | Fortified Reinforcement | 2 | 1 Thorium Ingot, 1 Iron Ingot |
 
 ## Sentries and Sentinels

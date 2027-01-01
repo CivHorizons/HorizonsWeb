@@ -13,7 +13,7 @@ New here? Start with [Getting Started](./getting-started).
 | | | |
 |---|---|---|
 | ![](/items/groups.png) | [Groups](./groups) | Your town, nation or circle of friends, and who may do what in it |
-| ![](/items/reinforcement-reinforced.png) | [Reinforcement](./reinforcement) | Locking blocks to a group |
+| ![](/items/reinforcement-ironclad.png) | [Reinforcement](./reinforcement) | Locking blocks to a group |
 | ![](/items/sentry.png) | [Sentries and Sentinels](./surveillance) | Knowing who came by, and what they did |
 | ![](/items/aegis-vault.png) | [Aegis](./aegis) | Fields that keep outsiders from building on your land |
 

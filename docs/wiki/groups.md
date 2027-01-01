@@ -39,7 +39,7 @@ Create your own roles between Owner and Member under **Roles**. When a role is d
 | Manage Subgroups | Create and delete subgroups | | |
 | Delete Group | Delete the group | | |
 | Reinforce | [Reinforce](./reinforcement) blocks to the group | ✓ | ✓ |
-| Bypass Reinforcements | Break the group's reinforced blocks instantly and get the material back | ✓ | |
+| Bypass Reinforcements | Break the group's reinforced blocks instantly and get the material back, if it's lost no more than 25% of its strength | ✓ | |
 | Access | Use the group's reinforced chests, doors and benches | ✓ | ✓ |
 | Receive Alerts | Hear from the group's [Sentries and Sentinels](./surveillance) | ✓ | ✓ |
 | Read Logs | Read what the group's Sentinels recorded | ✓ | ✓ |
